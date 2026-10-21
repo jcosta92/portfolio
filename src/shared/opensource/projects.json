@@ -1,6 +1,50 @@
 {
   "data": [
     {
+      "id": "3",
+      "name": "Premier League Predictions",
+      "createdAt": "2026-10-12T00:00:00Z",
+      "url": "https://github.com/jcosta92/PL_Predictions",
+      "description": "Found and fixed data leakage in my 2023 model. Honest result: 53.4% vs the bookmakers' 54.4%.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "scikit-learn",
+          "iconifyClass": "simple-icons:scikitlearn"
+        },
+        {
+          "name": "Jupyter",
+          "iconifyClass": "logos-jupyter"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Trading Agents",
+      "createdAt": "2026-10-12T00:00:00Z",
+      "url": "https://github.com/jcosta92/trading-agents",
+      "description": "1,152 paper-trading bots from 213 published strategies, plus an LLM news agent. Live dashboard.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "GitHub Actions",
+          "iconifyClass": "logos-github-actions"
+        },
+        {
+          "name": "LLM",
+          "iconifyClass": "simple-icons:anthropic"
+        }
+      ]
+    },
+    {
       "id": "4",
       "name": "Norvek Hub CMS",
       "createdAt": "2026-08-24T00:00:00Z",
@@ -27,12 +71,16 @@
       "name": "Investor Insights",
       "createdAt": "2026-02-23T00:00:00Z",
       "url": "https://github.com/jcosta92/InvestorInsights",
-      "description": "Automated investment analysis tool using Python and Excel, web scraping and report generation.",
+      "description": "Equity research app: pick a ticker, get a scraped valuation and governance-risk report. Live on Streamlit.",
       "isFork": false,
       "languages": [
         {
           "name": "Python",
           "iconifyClass": "logos-python"
+        },
+        {
+          "name": "Streamlit",
+          "iconifyClass": "simple-icons:streamlit"
         },
         {
           "name": "Excel",
@@ -59,24 +107,6 @@
         {
           "name": "CSS",
           "iconifyClass": "logos-css-3"
-        }
-      ]
-    },
-    {
-      "id": "3",
-      "name": "Premier League Result Predictor",
-      "createdAt": "2023-05-01T00:00:00Z",
-      "url": "https://github.com/jcosta92/Mid_project_PL",
-      "description": "Premier League analytics project combining football and weather datasets, Random Forest modelling and Tableau visualization.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "Tableau",
-          "iconifyClass": "logos-tableau-icon"
         }
       ]
     }

@@ -387,7 +387,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "My projects make use of vast variety of technology tools, including Python, SQL, Tableau, Excel, and web programming.",
+    "My projects use Python, SQL, LLMs, TypeScript, Tableau and Excel — from data pipelines and prediction models to live web apps.",
   avatar_image_path: "projects_image.svg",
 };
 
