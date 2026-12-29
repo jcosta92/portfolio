@@ -366,7 +366,7 @@ const experience = {
           color: "#0879bf",
         },
         {
-          title: "KPI Analyst",
+          title: "Data Analyst",
           company: "EDP S.A.",
           company_url: "https://www.edp.pt/",
           logo_path: "edp.png",
